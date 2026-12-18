@@ -7,7 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Embedded+Systems+%26+Robotics;Backend+%26+Full-Stack+Developer;From+microcontrollers+to+web+applications" alt="Embedded systems, backend, and full-stack developer" />
 
 [![Email](https://img.shields.io/badge/Email-sief4136%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sief4136@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Sief--Ali-181717?style=for-the-badge&logo=github)](https://github.com/Sief-Ali)
+[![Website](https://img.shields.io/badge/Website-Sief--Ali-181717?style=for-the-badge&logo=website)](https://sief.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sief-ali/)
 
 </div>
